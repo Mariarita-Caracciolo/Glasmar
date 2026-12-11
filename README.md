@@ -1,22 +1,21 @@
-# GLASMAR project website
+# GLASMAR website (GitHub Pages)
 
-A lightweight, responsive static website for GitHub Pages.
+Static multi-page project website.
 
-## Files
-- `index.html` — page structure and project content
-- `style.css` — visual design and responsive layout
+- `index.html` — project overview and proposed GLASMAR-EXP demonstrator
+- `work-packages.html` — WP1–WP4 descriptions and supplied Gantt chart
+- `videos.html` — placeholder ready for video embeds
+- `contact.html` — project members
+- `style.css` — shared visual design
+- `assets/glasmar-gantt.png` — supplied project schedule
 
-## Publish with GitHub Pages
-1. Upload `index.html` and `style.css` to the root of the `Glasmar` repository.
-2. Open the repository on GitHub and select **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then click **Save**.
-5. Wait for GitHub Pages to publish the site. The address should be:
-   `https://mariarita-caracciolo.github.io/Glasmar/`
+## Publish
+Upload all files and the `assets` folder to the root of the GitHub repository. Then go to **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, and save.
 
-## Updating the site
-Edit the text in `index.html`. Adjust colours, spacing and typography in `style.css`.
-The site uses no build tools or JavaScript framework. Google Fonts are loaded remotely; system sans-serif fallbacks are included.
+Expected URL: https://mariarita-caracciolo.github.io/Glasmar/
 
-## Content note
-The project description supplied for this website describes GLASMAR-EXP as a proposed experimental demonstrator. The website preserves that distinction and does not present it as a completed deployment. Institution names in the collaboration section are those mentioned in the supplied project text, not an exhaustive confirmed partner list.
+## Add videos
+Replace the placeholder in `videos.html` with an iframe embed copied from YouTube or Vimeo.
+
+## Before publishing
+The Contact page marks missing details for Bruno Huntzinger and Nicolas Cusseau for confirmation. Add their correct email addresses and approved project descriptions before publishing. Confirm all member details with the project team.
